@@ -1,1 +1,1 @@
-window.FULL_REPORT_CATALOG=[{"slug":"2026-H1","label":"2026 年上半年","start":"2026-01-01","end":"2026-06-30","cutoff":"2026-06-30","complete":true,"works":4687,"authors":3120,"active_cps":39,"version":"3cff32170bcb"}];
+window.FULL_REPORT_CATALOG=[{"slug":"2026-H1","label":"2026 年上半年","start":"2026-01-01","end":"2026-06-30","cutoff":"2026-06-30","complete":true,"works":4692,"authors":3125,"active_cps":40,"version":"1524cf39d77d"}];
